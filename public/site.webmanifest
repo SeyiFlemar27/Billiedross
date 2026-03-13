@@ -1,0 +1,19 @@
+{
+  "name": "Drossel Design",
+  "short_name": "Drossel",
+  "icons": [
+    {
+      "src": "https://res.cloudinary.com/drefcs4o2/image/upload/w_192,h_192,c_pad,g_center,f_png,q_auto/v1772730156/logo_transparent_sk6mxc.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://res.cloudinary.com/drefcs4o2/image/upload/w_512,h_512,c_pad,g_center,f_png,q_auto/v1772730156/logo_transparent_sk6mxc.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#1a1a1a",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
